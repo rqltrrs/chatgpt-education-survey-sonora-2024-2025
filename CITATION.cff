@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "ChatGPT Education Survey in Sonora, Mexico (2024–2025)"
+type: dataset
+authors:
+  - family-names: "Torres-Peralta"
+    given-names: "Raquel"
+  - family-names: "Cirett-Galán"
+    given-names: "Federico"
+repository-code: "https://github.com/rqltrrs/chatgpt-education-survey-sonora-2024-2025"
+license: "CC-BY-4.0"
