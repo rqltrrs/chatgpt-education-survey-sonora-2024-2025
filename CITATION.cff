@@ -7,5 +7,8 @@ authors:
     given-names: "Raquel"
   - family-names: "Cirett-Galán"
     given-names: "Federico"
+doi: "10.5281/zenodo.18626800"
+url: "https://doi.org/10.5281/zenodo.18626800"
+date-released: 2026-02-12
 repository-code: "https://github.com/rqltrrs/chatgpt-education-survey-sonora-2024-2025"
 license: "CC-BY-4.0"
